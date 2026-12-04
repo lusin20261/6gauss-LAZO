@@ -1,0 +1,15 @@
+print("======================")
+print("    MI CALCULADORA    ")
+print("======================")
+
+while True:
+    print("")
+    print("¿Qué operación deseas realizar?")
+    print("1.suma")
+    print("2.resta")
+    print("3.multiplicación")
+    print("4.divión")
+    print("5.potencia")
+    print("6.radicación")
+    print("7.salir")
+    print("-----------------------")
